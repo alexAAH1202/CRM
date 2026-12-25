@@ -980,3 +980,15 @@ me` query per board I can see (only matching items are billed, plus one read per
 - Opt-in (7f.2): only items someone has added with **Add to calendar** (`onCalendar: true` on the
   item) go on a calendar. The sync bookmark was renamed so every item is checked once more, which
   takes the earlier automatic events off again.
+
+### D104. Voice typing everywhere
+
+- One app-wide **Dictate** button (`web/src/features/dictation`), not a mic per field: whenever a
+  text box has focus it appears in the bottom-right corner; pressing it (or Alt+M) types what you
+  say into that box at the cursor, as ordinary input events, so every field (item names, cells,
+  comments, search, dashboard and automation settings) works without changes of its own.
+- It uses the browser's built-in speech recognition (Web Speech API): free and keyless. Chrome,
+  Edge and Safari have it; elsewhere the button never shows. Chrome sends the audio to Google's
+  speech service; Sorted itself stores no audio.
+- Pressing the button keeps the text box focused, so inline edits stay open; moving to another box
+  stops dictation. Words are capitalised at the start of a box or after a full stop.

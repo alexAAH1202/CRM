@@ -29,6 +29,7 @@
 - **Time tracking** column: press ▶ to time something, or add time you already spent. **Timesheet**
   (sidebar) totals it by person or item, with CSV export.
 - **My work**: everything assigned to you, by due date. **Search**: Ctrl/⌘+K.
+- **Voice typing**: click into any text box (an item name, a cell, a comment, search…) and press the **Dictate** button that appears in the bottom-right corner, or Alt+M. Speak, and press **Stop** when you're done. Works in Chrome, Edge and Safari; the first time, allow the microphone.
 - **Google Calendar**: open an item and press **Add to calendar**. Its due date then shows as an all-day event on the "Sorted – name" calendar of whoever it's assigned to (or whoever created it). It updates when the date changes and disappears when the item is Done or you press **remove**.
 - **Groups**: every list has a **Group** column. Change it to move an item to another group (or drag the item). When you make a list you choose its groups: the template's own, Tasks, Bills, Study, Project, or your own.
 - **New documents**: in a Files cell, **New document** makes a Google Doc named after the item, attaches it and opens it. Everyone in the household who can edit can edit it (it downloads as Word from File → Download).

@@ -8,6 +8,7 @@ const SHORTCUTS: Array<[string, string]> = [
   ['Enter', 'Edit the cell, or open a card'],
   ['Space, then arrows, then Space', 'Drag a card or row with the keyboard'],
   ['Esc', 'Close a dialog or panel; cancel an edit'],
+  ['Alt + M', 'Voice typing into the text box you’re in (press again to stop)'],
   ['?', 'Show this list'],
 ];
 
