@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react';
+import { DictationButton } from '../features/dictation/DictationButton';
 import { BrowserRouter, Outlet, Route, Routes } from 'react-router-dom';
 import { FullPageSpinner } from '../components/FullPageSpinner';
 import { Toaster } from '../components/ui';
@@ -61,6 +62,7 @@ export function App() {
           </Suspense>
         </BrowserRouter>
         <Toaster />
+        <DictationButton />
         <UsageMeterGate />
       </AuthProvider>
     </ErrorBoundary>
